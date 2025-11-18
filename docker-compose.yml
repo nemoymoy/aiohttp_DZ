@@ -1,7 +1,7 @@
 services:
   db:
     image: postgres:14.3-alpine3.15
-    container_name: asyncio_DZ
+    container_name: aiohttp_DZ
     ports:
       - "5431:5432"
     environment:
